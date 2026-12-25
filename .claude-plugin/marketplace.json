@@ -97,11 +97,11 @@
         "source": "git-subdir",
         "url": "https://github.com/aeriondyseti/vector-memory-mcp.git",
         "path": "plugin",
-        "ref": "v3.2.0",
-        "sha": "ef2413af509184eb2dd096bd716103f0af6327b3"
+        "ref": "v4.0.0",
+        "sha": "17a666cb32c880683411e3a66f119be8e81a4a4a"
       },
       "description": "RAG-powered session memory with waypoints for Claude Code",
-      "version": "3.2.0",
+      "version": "4.0.0",
       "author": {
         "name": "AerionDyseti"
       },
